@@ -1,2 +1,3 @@
-// The page is rendered by the original Figma prototype inside index.html.
-// Figma owns the prototype's native hotspots, transitions, and Smart Animate behavior.
+// The original Figma prototype owns its native hotspots, transitions,
+// Smart Animate interactions, and in-prototype scrolling behavior.
+// This host page preserves the Figma frame's exact 1512:9125 aspect ratio.
