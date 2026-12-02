@@ -1,3 +1,3 @@
-// The original Figma prototype owns its native hotspots, transitions,
-// Smart Animate interactions, and in-prototype scrolling behavior.
-// This host page preserves the Figma frame's exact 1512:9125 aspect ratio.
+// Keep the host page lightweight: Figma renders the original prototype,
+// including its own hotspot transitions and Smart Animate interactions.
+// Native document scrolling is smooth on supported browsers.
