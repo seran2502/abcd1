@@ -1,14 +1,11 @@
-# EkLink landing page
+# EkLink — Figma export
 
-Responsive single-page landing page for EkLink, built with semantic HTML, CSS, and vanilla JavaScript.
+This landing page is based on the supplied Figma AutoHTML export and uses the exported layout, copy, colours, and screen assets rather than AI-generated replacement UI.
 
 ## Files
-- `index.html` — page content and section structure
-- `style.css` — responsive styling and visual layout
-- `script.js` — mobile navigation, FAQ accordion, and footer year
+- index.html — exported design markup
+- style.css — responsive fit and interaction styling
+- script.js — proportional scaling, working navigation, FAQ accordion, and prototype modal
+- assets/ — exported product-screen imagery
 
-## Run
-Open `index.html` in a browser. No build tools or dependencies are required.
-
-## Design direction
-The implementation follows the supplied EkLink Figma reference: warm off-white canvas, Bricolage Grotesque and DM Sans typography, lavender accents, pastel feature panels, compact feature cards, and responsive layouts.
+Open index.html directly in a browser. No build step is required.
