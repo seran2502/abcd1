@@ -1,11 +1,11 @@
 (() => {
   const toggle = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('.main-nav');
+  const nav = document.querySelector('.nav');
   if (toggle && nav) {
     toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') !== 'true';
-      toggle.setAttribute('aria-expanded', String(open));
-      nav.classList.toggle('open', open);
+      const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+      toggle.setAttribute('aria-expanded', String(expanded));
+      nav.classList.toggle('open', expanded);
     });
     nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
       nav.classList.remove('open');
@@ -18,18 +18,11 @@
       }
     });
   }
-
-  const modal = document.querySelector('.demo-modal');
-  const openModal = () => { modal.hidden = false; document.body.classList.add('modal-open'); modal.querySelector('.modal-close').focus(); };
-  const closeModal = () => { modal.hidden = true; document.body.classList.remove('modal-open'); };
-  document.querySelectorAll('[data-open-demo]').forEach(button => button.addEventListener('click', openModal));
-  document.querySelectorAll('[data-close-demo]').forEach(button => button.addEventListener('click', closeModal));
-  document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal && !modal.hidden) closeModal(); });
-
-  // Keep only one FAQ answer expanded at a time for a tidy accordion.
   document.querySelectorAll('.faq-list details').forEach(detail => {
     detail.addEventListener('toggle', () => {
-      if (detail.open) document.querySelectorAll('.faq-list details').forEach(other => { if (other !== detail) other.open = false; });
+      if (detail.open) document.querySelectorAll('.faq-list details').forEach(other => {
+        if (other !== detail) other.open = false;
+      });
     });
   });
   const year = document.getElementById('year');
