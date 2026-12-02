@@ -1,9 +1,23 @@
 # EkLink landing page
 
-The page embeds the **actual Figma prototype starting frame** (`Desktop - 1`, node `2:1496`) rather than a recreated approximation. This preserves the source design, exact alignment, screen assets, hotspots, and Figma prototype transitions.
+EkLink is a responsive, static landing page for a digital business card and networking product. The page follows the supplied Figma direction with a warm paper palette, Bricolage Grotesque display type, DM Sans body copy, lavender CTAs, rounded editorial cards, product mockups, and smooth section navigation.
+
+The implementation is intentionally rendered in the repository instead of depending on a cross-origin Figma iframe. That keeps the page reliable in production, prevents fixed-canvas clipping, and makes the layout responsive on small screens.
 
 ## Run locally
-Open `index.html` in a browser. No build step is required.
 
-## Source
-[EkLink Figma prototype](https://www.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&t=N4kd3vHUt2vXnP4s-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A1496)
+No build step is required. Serve the repository root with any static server, for example:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000/`.
+
+## Included interactions
+
+The header becomes sticky with a compact mobile menu, internal links use smooth scrolling, section navigation updates as you move through the page, reveal animations respect reduced-motion preferences, and FAQ rows expand inline. The “See EkLink in action” button still opens the supplied Figma prototype in a new tab.
+
+## Source reference
+
+[EkLink Figma design frame](https://www.figma.com/design/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&t=Vga2wyLd86I3fkFD-1) · [EkLink Figma prototype](https://www.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&t=Z8KZMfrJ5CreGNa1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A1496)

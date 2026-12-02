@@ -1,1 +1,11 @@
-:root{--eklink-paper:#F9F7F1;--eklink-ink:#171412;--eklink-purple:#AA88FC;--eklink-muted:#5C5751;}
+:root{
+  --paper:#F9F7F1;
+  --ink:#171412;
+  --muted:#5C5751;
+  --purple:#AA88FC;
+  --line:#E6DFD1;
+  --card:#F3EFE8;
+  --sand:#E6DFD1;
+  --font-display:'Bricolage Grotesque',sans-serif;
+  --font-body:'DM Sans',sans-serif;
+}

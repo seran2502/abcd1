@@ -6,26 +6,205 @@
   <meta name="theme-color" content="#F9F7F1">
   <meta name="description" content="Your Digital EkLink for modern networking. Share your contact, capture who you meet, and keep your network growing.">
   <title>EkLink — Your Digital EkLink for modern networking</title>
-  <link rel="preconnect" href="https://embed.figma.com">
-  <link rel="preconnect" href="https://www.figma.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./vars.css">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <main class="site" aria-label="EkLink landing page">
-    <iframe
-      class="prototype"
-      title="EkLink interactive landing page"
-      src="https://embed.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&amp;starting-point-node-id=2%3A1496&amp;scaling=fit-width&amp;content-scaling=responsive&amp;embed-host=eklink-website&amp;footer=false&amp;viewport-controls=false&amp;device-frame=false&amp;show-proto-sidebar=false&amp;hotspot-hints=false"
-      width="1440"
-      height="8930"
-      allow="fullscreen"
-      allowfullscreen
-      loading="eager"
-      fetchpriority="high"
-      referrerpolicy="strict-origin-when-cross-origin">
-    </iframe>
-    <noscript><p class="fallback">Enable JavaScript to view the interactive EkLink prototype. <a href="https://www.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&amp;t=Vga2wyLd86I3fkFD-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2%3A1496">Open the prototype in Figma</a>.</p></noscript>
-  </main>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="wordmark" href="#home" aria-label="EkLink home">EkLink<span aria-hidden="true">.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-menu>
+          <a class="nav-link is-active" href="#home">Home</a>
+          <a class="nav-link" href="#features">Features</a>
+          <a class="nav-link" href="#templates">Templates</a>
+          <a class="nav-link" href="#pricing">Pricing</a>
+          <a class="nav-link" href="#resources">Resources</a>
+          <a class="button button-small button-primary nav-cta" href="#pricing">Start for $1 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home" data-section>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Digital business card</p>
+            <h1>Your Digital EkLink for <em>modern networking.</em></h1>
+            <p class="hero-description">Share your contact, capture who you meet, follow up with your connections and keep your network growing.</p>
+            <div class="button-row">
+              <a class="button button-primary" href="#pricing">Start for $1 <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline" href="https://www.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&amp;t=Z8KZMfrJ5CreGNa1-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=2%3A1496" target="_blank" rel="noreferrer">See EkLink in action <span aria-hidden="true">▶</span></a>
+            </div>
+            <p class="hero-note">Unlimited digital cards <span>·</span> AI tools <span>·</span> Instant sharing <span>·</span> Works offline</p>
+          </div>
+          <div class="hero-art reveal reveal-delay" aria-label="EkLink digital business card previews">
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="hero-card hero-card-back hero-card-rose">
+              <div class="mockup-top"><span>EK</span><span>↗</span></div>
+              <div class="mockup-portrait portrait-rose"></div>
+              <strong>Olivia<br>Thompson</strong>
+              <small>Creative director</small>
+            </div>
+            <div class="hero-card hero-card-back hero-card-blue">
+              <div class="mockup-top"><span>EK</span><span>↗</span></div>
+              <div class="mockup-portrait portrait-blue"></div>
+              <strong>Marcus<br>Chen</strong>
+              <small>Founder · Northstar</small>
+            </div>
+            <div class="hero-card hero-card-front hero-card-lilac">
+              <div class="mockup-top"><span>EK</span><span class="mockup-dot"></span></div>
+              <div class="mockup-portrait portrait-lilac"></div>
+              <strong>Alex<br>Morgan</strong>
+              <small>Product designer</small>
+              <div class="mockup-links"><span>portfolio</span><span>linkedin</span><span>book time</span></div>
+            </div>
+            <div class="art-caption"><span class="caption-dot"></span> A better way to connect</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="problem section section-tight" id="problem" data-section>
+        <div class="container narrow-copy reveal">
+          <p class="eyebrow">The old way is holding connections back</p>
+          <h2>Everything about how we connect has changed.<br><span>Except the business card.</span></h2>
+          <p>We meet at conferences, on video calls, in coworking spaces, and across the world. Yet most introductions still end with a piece of paper or a contact saved without any context.</p>
+          <p>A name and number won't remind you what you discussed, why you connected, or what you promised to do next.</p>
+          <p class="problem-closer">It's time for the business card to carry <strong>the conversation forward.</strong></p>
+        </div>
+      </section>
+
+      <section class="section feature-overview" id="features" data-section>
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">One place for every introduction</p>
+            <h2>Meet Pana EkLink, the only app you'll need for <em>meetings.</em></h2>
+            <p>Your professional identity and every connection it makes, built in one place.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal"><span class="feature-icon">▣</span><h3>Digital business card</h3><p>Share your professional identity instantly.</p></article>
+            <article class="feature-card reveal reveal-delay-1"><span class="feature-icon">⌗</span><h3>Lead scanning</h3><p>Capture contacts when you're meeting people at events.</p></article>
+            <article class="feature-card reveal reveal-delay-2"><span class="feature-icon">♧</span><h3>Contacts Hub</h3><p>Keep your connections organized and trackable in one place.</p></article>
+            <article class="feature-card reveal"><span class="feature-icon">◫</span><h3>Meeting booking</h3><p>Book meetings with anyone you meet by connecting your calendar.</p></article>
+            <article class="feature-card reveal reveal-delay-1"><span class="feature-icon">◌</span><h3>Follow-ups</h3><p>Mark follow-up dates for timely reminders and alerts.</p></article>
+            <article class="feature-card reveal reveal-delay-2"><span class="feature-icon">✣</span><h3>Brand kit</h3><p>Build email signatures, virtual backgrounds and everything else you need.</p></article>
+          </div>
+          <div class="button-row centered reveal"><a class="button button-primary" href="#pricing">Get the individual plan <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#how-it-works">Watch how it works <span aria-hidden="true">▶</span></a></div>
+        </div>
+      </section>
+
+      <section class="section connection-section" id="feature-details" data-section>
+        <div class="container">
+          <div class="section-heading centered reveal"><p class="eyebrow">From first hello to next step</p><h2>Carry every connection<br><em>forward.</em></h2><p>Introductions are just the start. Every meeting and contact is carried forward into a network ready to return value every day.</p></div>
+          <div class="story-stack">
+            <article class="story-card story-rose reveal">
+              <div class="story-copy"><span class="story-number">01</span><h3>A card that is yours, in every way.</h3><p>Bring your entire identity into one virtual card: your role, company, website, portfolio, social profiles, contact details, and the action you want someone to take next.</p><a class="text-link" href="#templates">Explore digital business cards <span aria-hidden="true">↗</span></a></div>
+              <div class="story-media media-card"><img src="./assets/image-10.webp" alt="Digital business card preview" loading="lazy"></div>
+            </article>
+            <article class="story-card story-blue reveal">
+              <div class="story-media media-card"><img src="./assets/image-50.webp" alt="Captured contact preview" loading="lazy"></div>
+              <div class="story-copy"><span class="story-number">02</span><h3>Remember everyone you meet.</h3><p>Collect details through your card's lead form or scanner. Add what you discussed, what matters to the person, and what you agreed to do next.</p><a class="text-link" href="#how-it-works">Explore lead capture <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="story-card story-orange reveal">
+              <div class="story-copy"><span class="story-number">03</span><h3>Make the next conversation happen.</h3><p>A great introduction can fade when the day gets busy. Keep what you discussed with the contact, set a reminder to reach out, and make it easy to book time together.</p><a class="text-link" href="#pricing">Explore meeting bookings <span aria-hidden="true">↗</span></a></div>
+              <div class="story-media media-card"><img src="./assets/image-60.webp" alt="Meeting booking preview" loading="lazy"></div>
+            </article>
+            <article class="story-card story-lilac reveal">
+              <div class="story-media media-card"><img src="./assets/image-70.webp" alt="AI enrichment preview" loading="lazy"></div>
+              <div class="story-copy"><span class="story-number">04</span><h3>Enrich every interaction until it's complete.</h3><div class="story-subtitle">AI lead enrichment <span>Available now</span></div><p>Enrich a contact when you need a clearer picture of the person or their company. Voice note support is coming soon.</p><a class="text-link" href="#resources">Explore AI lead enrichment <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section steps-section" id="how-it-works" data-section>
+        <div class="container">
+          <div class="section-heading centered reveal"><p class="eyebrow">The connection loop</p><h2>EkLink them once.<br><em>Stay connected forever.</em></h2><p>Whether you meet someone at an event or in an everyday conversation, EkLink gives the connection a place to go.</p></div>
+          <div class="steps-grid">
+            <article class="step-card reveal"><span class="step-number">01</span><div class="step-icon">↗</div><h3>Share your Digital EkLink in seconds</h3><p>Create cards for the different ways you connect. Add your details, links, and a design that represents you.</p></article>
+            <article class="step-card reveal reveal-delay-1"><span class="step-number">02</span><div class="step-icon">⌗</div><h3>Record all the connections you make</h3><p>Let someone share their details back through your card. Scan a business card or badge when you meet in person.</p></article>
+            <article class="step-card reveal reveal-delay-2"><span class="step-number">03</span><div class="step-icon">✎</div><h3>Remember every single detail</h3><p>Add notes and custom details to a contact. Use AI enrichment when you need more information.</p></article>
+            <article class="step-card reveal reveal-delay-3"><span class="step-number">04</span><div class="step-icon">◫</div><h3>Create outcomes from your meeting</h3><p>Set a reminder or book a meeting. When it's time to reconnect, you'll have the context you need.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section templates-section" id="templates" data-section>
+        <div class="container">
+          <div class="section-heading centered reveal"><p class="eyebrow">Make it yours</p><h2>Your EkLink, shaped<br><em>how you like it.</em></h2><p>Choose a professionally designed template and make it yours with the right content, links, and colours. Create as many cards as you need.</p></div>
+          <div class="template-gallery reveal">
+            <div class="template-phone phone-tilt-left"><img src="./assets/image-1-10.webp" alt="EkLink template preview" loading="lazy"></div>
+            <div class="template-phone"><img src="./assets/blue-good-people-contact-card-10.webp" alt="Blue EkLink template preview" loading="lazy"></div>
+            <div class="template-phone"><img src="./assets/minimalist-pink-contact-card-ui-10.webp" alt="Pink EkLink template preview" loading="lazy"></div>
+            <div class="template-phone phone-tilt-right"><img src="./assets/lavender-contact-card-ui-mockup-10.webp" alt="Lavender EkLink template preview" loading="lazy"></div>
+          </div>
+          <div class="button-row centered reveal"><a class="button button-outline" href="#pricing">Explore templates <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="section audience-section" id="audience" data-section>
+        <div class="container">
+          <div class="section-heading centered reveal"><p class="eyebrow">Made for people who meet people</p><h2>One identity. Many ways<br><em>to show up.</em></h2></div>
+          <div class="audience-grid">
+            <article class="audience-card reveal"><span class="audience-icon">▣</span><h3>Individuals and professionals</h3><p>Keep a polished identity ready to share and a better record of the people you meet.</p></article>
+            <article class="audience-card reveal reveal-delay-1"><span class="audience-icon">↗</span><h3>Founders and solopreneurs</h3><p>Bring your work, links, and contact details into one place. Carry forward conversations that could become customers.</p></article>
+            <article class="audience-card reveal reveal-delay-2"><span class="audience-icon">♧</span><h3>Sales and business development</h3><p>Exchange details quickly, keep the context, and stay on top of the next conversation.</p></article>
+            <article class="audience-card reveal reveal-delay-3"><span class="audience-icon">♧</span><h3>Teams</h3><p>Give your people a consistent way to represent your brand and capture the connections they make.</p></article>
+          </div>
+          <div class="button-row centered reveal"><a class="button button-primary" href="#pricing">Explore EkLink for individuals <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#pricing">Explore EkLink for teams <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="section resource-section" id="resources" data-section>
+        <div class="container resource-grid">
+          <article class="resource-card resource-pink reveal"><p class="eyebrow">Stay in the loop</p><h2>Keep your connections<br><em>moving with you.</em></h2><p>EkLink is designed to connect with the essentials you'll need to keep your network working.</p><a class="text-link" href="#pricing">Explore integrations <span aria-hidden="true">→</span></a></article>
+          <article class="resource-card resource-blue reveal reveal-delay-1"><p class="eyebrow">For teams and events</p><h2>Running an entire event floor?<br><em>Meet Pana Events.</em></h2><p>Bring event discovery, execution, lead capture, CRM workflows, and ROI measurement together.</p><a class="text-link" href="#pricing">Explore Pana Events <span aria-hidden="true">→</span></a></article>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing" data-section>
+        <div class="container">
+          <div class="pricing-card reveal">
+            <div class="section-heading centered"><p class="eyebrow">Simple by design</p><h2>Unlimited digital cards for <em>$1/month.</em></h2><p>Create and share unlimited digital cards, capture connections, keep context, and manage your next steps. Use credits for actions such as enrichment when you need them.</p></div>
+            <div class="button-row centered"><a class="button button-dark" href="mailto:hello@eklink.app?subject=Start%20my%20EkLink">Start for $1 <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#faq">See pricing and credits <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" data-section>
+        <div class="container faq-layout">
+          <div class="faq-intro reveal"><p class="eyebrow">Answers, without the runaround</p><h2>FAQs</h2><p>Everything you need to know before sharing your first EkLink.</p></div>
+          <div class="faq-list reveal reveal-delay-1">
+            <details open><summary>What is Pana EkLink?</summary><p>EkLink is a digital business card and networking tool that helps you share your identity and manage the people you meet.</p></details>
+            <details><summary>Do people need EkLink to view my card?</summary><p>No. People can open your shared digital card from its link in any browser.</p></details>
+            <details><summary>Can I create more than one digital business card?</summary><p>Yes. Create different cards for different roles, businesses, or occasions.</p></details>
+            <details><summary>Can I capture contacts offline?</summary><p>EkLink supports contact capture when you are offline; syncing requires a connection.</p></details>
+            <details><summary>How does AI lead enrichment work?</summary><p>AI lead enrichment can add useful professional context to captured contacts when you choose to use it.</p></details>
+            <details><summary>What is the difference between Pana EkLink and Pana Events?</summary><p>EkLink helps individuals manage connections. Pana Events supports organizations running events and managing event workflows.</p></details>
+            <details><summary>How do credits work?</summary><p>Credits are used for selected actions such as enrichment when you need them.</p></details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="wordmark" href="#home">EkLink<span aria-hidden="true">.</span></a>
+        <p>Turn introductions into momentum.</p>
+        <div class="footer-links"><a href="#features">Features</a><a href="#templates">Templates</a><a href="#pricing">Pricing</a><a href="mailto:hello@eklink.app">Contact</a></div>
+        <p class="copyright">© <span data-year></span> EkLink. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
   <script src="./script.js" defer></script>
 </body>
 </html>
