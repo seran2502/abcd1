@@ -16,8 +16,8 @@ Then open `http://localhost:8000/`.
 
 ## Included interactions
 
-The header becomes sticky with a compact mobile menu, internal links use smooth scrolling, section navigation updates as you move through the page, reveal animations respect reduced-motion preferences, and FAQ rows expand inline. The “See EkLink in action” button still opens the supplied Figma prototype in a new tab.
+The header becomes sticky with a compact mobile menu, internal links use smooth scrolling, section navigation updates as you move through the page, reveal animations respect reduced-motion preferences, and FAQ rows expand inline. All page actions stay within the landing page; there are no external redirects or new-tab links.
 
 ## Source reference
 
-[EkLink Figma design frame](https://www.figma.com/design/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&t=Vga2wyLd86I3fkFD-1) · [EkLink Figma prototype](https://www.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&t=Z8KZMfrJ5CreGNa1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A1496)
+[EkLink Figma design frame](https://www.figma.com/design/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=1-1973&t=Vga2wyLd86I3fkFD-1) · [EkLink Figma prototype](https://www.figma.com/proto/p6EcLOzUJ0t07zSLQtI5Mr/EkLink?node-id=2-369&t=BaULYBwn34sWMmzJ-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A1496)

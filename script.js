@@ -4,7 +4,7 @@
   const menuButton = document.querySelector('[data-menu-toggle]');
   const menu = document.querySelector('[data-menu]');
   const navLinks = [...document.querySelectorAll('.nav-link[href^="#"]')];
-  const sections = [...document.querySelectorAll('[data-section]')];
+  const sections = [...document.querySelectorAll('[data-section], #pricing')];
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sectionNavMap = {
     home: 'home',
@@ -67,7 +67,10 @@
         if (!entry.isIntersecting) return;
         const activeId = sectionNavMap[entry.target.id];
         if (!activeId) return;
-        navLinks.forEach((link) => link.classList.toggle('is-active', link.getAttribute('href') === `#${activeId}`));
+        navLinks.forEach((link) => {
+          if (link.getAttribute('href') === `#${activeId}`) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        });
       });
     }, { threshold: 0.2, rootMargin: '-25% 0px -60% 0px' });
     sections.forEach((section) => sectionObserver.observe(section));
